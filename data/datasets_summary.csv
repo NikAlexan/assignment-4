@@ -1,0 +1,10 @@
+name,vertices,edges,has_cycles,density,sccs
+small_cyclic_sparse,7,11,True,sparse,2
+small_cyclic_medium,8,13,True,medium,3
+small_dag_sparse,9,13,False,sparse,9
+medium_cyclic_sparse,12,17,True,sparse,3
+medium_cyclic_medium,15,18,True,medium,4
+medium_dag_medium,18,48,False,medium,18
+large_cyclic_sparse,25,34,True,sparse,5
+large_cyclic_medium,35,51,True,medium,6
+large_dag_dense,40,480,False,dense,40
