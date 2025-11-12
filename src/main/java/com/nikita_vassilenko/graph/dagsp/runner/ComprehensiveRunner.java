@@ -1,7 +1,7 @@
-package com.nikita_vassilenko.assignment4.runner;
+package com.nikita_vassilenko.graph.dagsp.runner;
 
 import com.google.gson.*;
-import com.nikita_vassilenko.assignment4.Algorithm13;
+import com.nikita_vassilenko.graph.dagsp.Algorithm13;
 import java.io.*;
 import java.nio.file.*;
 import java.util.*;

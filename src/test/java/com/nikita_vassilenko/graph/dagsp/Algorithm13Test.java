@@ -1,4 +1,4 @@
-package com.nikita_vassilenko.assignment4;
+package com.nikita_vassilenko.graph.dagsp;
 
 import org.junit.jupiter.api.*;
 import static org.junit.jupiter.api.Assertions.*;

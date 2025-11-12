@@ -1,4 +1,4 @@
-package com.nikita_vassilenko.assignment4;
+package com.nikita_vassilenko.graph.dagsp;
 
 import com.google.gson.*;
 import java.io.*;

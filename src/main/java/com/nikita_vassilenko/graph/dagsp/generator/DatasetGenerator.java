@@ -1,4 +1,4 @@
-package com.nikita_vassilenko.assignment4.generator;
+package com.nikita_vassilenko.graph.dagsp.generator;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
